@@ -7,7 +7,7 @@ from threading import Thread
 # Для Windows напрямую:
 # bot = telebot.TeleBot("ВАШ_ТОКЕН")
 # Для Replit через секреты:
-bot = telebot.TeleBot(os.environ['BOT_TOKEN'])
+bot = telebot.TeleBot("8357192177:AAGvwlMumbUzMwZ53lECQEsqx3iLNL7AbjY")
 
 # Языки пользователей
 user_lang = {}
